@@ -76,7 +76,7 @@ I love crafting responsive interfaces, experimenting with motion and interaction
 
 ### DESIGN & WORKFLOW
 
-<img src="https://skillicons.dev/icons?i=figma,canva,git,github,vscode&perline=7&theme=dark" alt="Figma Canva Git GitHub VS Code icons"/>
+<img src="https://skillicons.dev/icons?i=figma,canva,git,github,vscode&perline=7&theme=dark" alt="Figma Git GitHub VS Code icons"/>
 
 </div>
 
