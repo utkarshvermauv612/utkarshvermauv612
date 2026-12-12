@@ -65,33 +65,6 @@ I love the creative side of frontend development: thoughtful interfaces, smooth 
 
 ---
 
-## 🚀 Featured Projects
-
-### 🩺 MedVision AI
-An educational chest X-ray image-analysis project using deep learning.
-
-- Built an interactive application with Streamlit.
-- Used a DenseNet121-based model for image classification.
-- Focused on presenting model predictions through a simple interface.
-
-[![View MedVision AI](https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/utkarshvermauv612/MedVision-AI)
-
-### 📊 Job Tracker Portal
-A full-stack platform for organizing and tracking job applications.
-
-- **Frontend:** Next.js
-- **Backend:** NestJS
-- **Database:** PostgreSQL with Prisma
-- **Features:** Authentication and job application management
-
-[![Portfolio](https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://flourishing-fudge-69a08c.netlify.app/)
-
-### 💰 Smart Expense Tracker
-A project focused on helping users organize expenses and understand their spending.  
-_Add the repository link here when it is public._
-
----
-
 ## 📊 GitHub Overview
 
 <div align="center">
