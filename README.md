@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+👋 Hey there! I'm Utkarsh Verma<br><br> Frontend Developer | Full-Stack Developer | Creative Developer<br><br>Welcome to my GitHub profile! I'm a passionate developer who loves transforming ideas into interactive, visually appealing, and user-friendly digital experiences.<br><br>I enjoy building modern web applications, experimenting with creative animations, exploring new technologies, and continuously improving my development skills.<br><br>- 🔭 Currently working on **Full-Stack Web Development Projects**<br>- 🌱 Exploring advanced **Next.js, React.js, GSAP & Backend Development**<br>- 💻 Interested in **Frontend Development, UI/UX Design & Creative Web Experiences**<br>- 🎨 Passionate about clean UI, smooth animations, and responsive designs<br>- 🧠 Practicing **Data Structures & Algorithms** using C and C++<br>- 🤝 Open to collaboration on exciting open-source and web development projects<br>- 🎯 Goal: To become a skilled software developer and build impactful digital products.<br><br>---<br><br>## 🛠️ Tech Stack & Skills<br><br>### 🌐 Frontend Development<br><br>- HTML5<br>- CSS3<br>- JavaScript (ES6+)<br>- Tailwind CSS<br>- React.js<br>- Next.js<br>- GSAP (GreenSock Animation Platform)<br><br>### ⚙️ Programming Languages<br><br>- C<br>- C++<br><br>### 🗄️ Database & Backend<br><br>- MongoDB<br><br>### 🎨 Design & Creative Tools<br><br>- Figma<br>- Canva<br><br>## 📈 My Development Journey<br><br>I'm continuously learning, experimenting, and building projects to strengthen my technical skills.<br><br>My current focus areas:<br><br>- Advanced React.js and Next.js development<br>- Modern UI/UX implementation<br>- GSAP animations and interactive web experiences<br>- Full-stack application development<br>- Data Structures and Algorithms<br>- Open-source contributions<br><br>---<br><br>## 🤝 Let's Connect!<br><br>I'm always interested in connecting with developers, collaborating on projects, and exploring new opportunities.<br><br>- 💼 LinkedIn: https://www.linkedin.com/in/utkarsh-verma-242230382/<br>- 🐙 GitHub: https://github.com/utkarshvermauv612<br><br>## 💡 My Philosophy<br><br>> "Great things are built one line of code at a time. Keep learning, keep building, and never stop exploring."<br><br>### ⭐ Thanks for visiting my profile!
 
-<!--
-**utkarshvermauv612/utkarshvermauv612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/utkarsh_verma.uv) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/utkarsh-verma-242230382/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:utkarsh.ankuruv6125@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=utkarshvermauv612&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=utkarshvermauv612&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=utkarshvermauv612&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=utkarshvermauv612&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
