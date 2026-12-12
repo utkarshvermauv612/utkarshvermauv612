@@ -132,9 +132,6 @@ Building strong fundamentals through C, C++, and data-structure practice.
 
 <img width="72%" src="https://streak-stats.demolab.com?user=utkarshvermauv612&theme=tokyonight&hide_border=true&background=050816&ring=67E8F9&fire=F59E0B&currStreakLabel=67E8F9" alt="GitHub contribution streak"/>
 
-<br/><br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshvermauv612&bg_color=050816&color=C4B5FD&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 
 </div>
 
