@@ -1,18 +1,137 @@
-# 💫 About Me:
-👋 Hey there! I'm Utkarsh Verma<br><br> Frontend Developer | Creative Developer<br><br>Welcome to my GitHub profile! I'm a passionate developer who loves transforming ideas into interactive, visually appealing, and user-friendly digital experiences.<br><br>I enjoy building modern web applications, experimenting with creative animations, exploring new technologies, and continuously improving my development skills.<br><br>- 🔭 Currently working on **Full-Stack Web Development Projects**<br>- 🌱 Exploring advanced **Next.js, React.js, GSAP & Backend Development**<br>- 💻 Interested in **Frontend Development, UI/UX Design & Creative Web Experiences**<br>- 🎨 Passionate about clean UI, smooth animations, and responsive designs<br>- 🧠 Practicing **Data Structures & Algorithms** using C and C++<br>- 🤝 Open to collaboration on exciting open-source and web development projects<br>- 🎯 Goal: To become a skilled software developer and build impactful digital products.<br><br>---<br><br>## 🛠️ Tech Stack & Skills<br><br>### 🌐 Frontend Development<br><br>- HTML5<br>- CSS3<br>- JavaScript (ES6+)<br>- Tailwind CSS<br>- React.js<br>- Next.js<br>- GSAP (GreenSock Animation Platform)<br><br>### ⚙️ Programming Languages<br><br>- C<br>- C++<br><br>### 🗄️ Database & Backend<br><br>- MongoDB<br><br>### 🎨 Design & Creative Tools<br><br>- Figma<br>- Canva<br><br>## 📈 My Development Journey<br><br>I'm continuously learning, experimenting, and building projects to strengthen my technical skills.<br><br>My current focus areas:<br><br>- Advanced React.js and Next.js development<br>- Modern UI/UX implementation<br>- GSAP animations and interactive web experiences<br>- Full-stack application development<br>- Data Structures and Algorithms<br>- Open-source contributions<br><br>---<br><br>## 🤝 Let's Connect!<br><br>I'm always interested in connecting with developers, collaborating on projects, and exploring new opportunities.<br><br>- 💼 LinkedIn: https://www.linkedin.com/in/utkarsh-verma-242230382/<br>- 🐙 GitHub: https://github.com/utkarshvermauv612<br><br>## 💡 My Philosophy<br><br>> "Great things are built one line of code at a time. Keep learning, keep building, and never stop exploring."<br><br>### ⭐ Thanks for visiting my profile!
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:312E81,100:0EA5E9&text=UTKARSH%20VERMA&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Creative%20Developer&descAlignY=58&descSize=17&animation=fadeIn" alt="Animated header banner" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/utkarsh_verma.uv) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/utkarsh-verma-242230382/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:utkarsh.ankuruv6125@gmail.com) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+modern+web+experiences;Turning+ideas+into+interactive+interfaces;React.js+%7C+Next.js+%7C+GSAP;Always+learning.+Always+building." alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=utkarshvermauv612&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=utkarshvermauv612&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=utkarshvermauv612&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<br/>
+
+<a href="https://github.com/utkarshvermauv612">
+  <img src="https://komarev.com/ghpvc/?username=utkarshvermauv612&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile views" />
+</a>
+<a href="https://github.com/utkarshvermauv612?tab=followers">
+  <img src="https://img.shields.io/github/followers/utkarshvermauv612?label=FOLLOWERS&style=for-the-badge&color=6366F1" alt="GitHub followers" />
+</a>
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=utkarshvermauv612&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ✦ About Me
+
+Hey! I'm **Utkarsh Verma** — a developer who enjoys building clean, responsive, and engaging digital experiences.
+
+I love the creative side of frontend development: thoughtful interfaces, smooth interactions, meaningful animations, and details that make a product feel polished. I also explore full-stack development and programming fundamentals to understand how products work beyond the UI.
+
+- 🔭 Building and experimenting with web development projects.
+- 🌱 Deepening my knowledge of **React.js, Next.js, JavaScript, and GSAP**.
+- 🎨 Interested in UI/UX, creative development, and motion design.
+- 🧠 Practising problem-solving with **C and C++**.
+- 🤝 Open to collaborating on interesting projects and open-source contributions.
+- ⚡ I believe the best way to learn is to build, break, improve, and build again.
+
+---
+
+## ✧ Tech Stack
+
+<div align="center">
+
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react,nextjs,gsap&theme=dark" alt="Frontend technologies" />
+
+### Programming & Database
+<img src="https://skillicons.dev/icons?i=c,cpp,mongodb&theme=dark" alt="Programming and database technologies" />
+
+### Design & Creative Tools
+<img src="https://skillicons.dev/icons?i=figma,canva&theme=dark" alt="Design tools" />
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools" />
+
+</div>
+
+---
+
+## ⌘ What I Like Building
+
+| Area | What interests me |
+|:--|:--|
+| **Frontend** | Responsive layouts, reusable components, polished interfaces |
+| **Creative Development** | GSAP animations, transitions, interactive experiences |
+| **Full-Stack** | Connecting user interfaces with APIs, authentication, and databases |
+| **Problem Solving** | Strengthening programming fundamentals and DSA |
+
+---
+
+## 🚀 Featured Projects
+
+### 🩺 MedVision AI
+An educational chest X-ray image-analysis project using deep learning.
+
+- Built an interactive application with Streamlit.
+- Used a DenseNet121-based model for image classification.
+- Focused on presenting model predictions through a simple interface.
+
+[![View MedVision AI](https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/utkarshvermauv612/MedVision-AI)
+
+### 📊 Job Tracker Portal
+A full-stack platform for organizing and tracking job applications.
+
+- **Frontend:** Next.js
+- **Backend:** NestJS
+- **Database:** PostgreSQL with Prisma
+- **Features:** Authentication and job application management
+
+[![Portfolio](https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://flourishing-fudge-69a08c.netlify.app/)
+
+### 💰 Smart Expense Tracker
+A project focused on helping users organize expenses and understand their spending.  
+_Add the repository link here when it is public._
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=utkarshvermauv612&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshvermauv612&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=utkarshvermauv612&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## 🌐 Find Me Around the Web
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/utkarsh-verma-242230382/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://instagram.com/utkarsh_verma.uv">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="mailto:utkarsh.ankuruv6125@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://flourishing-fudge-69a08c.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### “Great things are built one line of code at a time.”
+
+**Thanks for stopping by! If you like what I'm building, consider leaving a ⭐ on a repository.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:312E81,100:0F172A&height=110&section=footer" alt="Decorative footer wave" />
+
+</div>
